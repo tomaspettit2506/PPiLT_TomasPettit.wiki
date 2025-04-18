@@ -10,6 +10,8 @@
 * **Emergency Contact**: Contact for an emergency if you had problem with your device
 * **Payment**: After you complete your order on the Order Page, you can paid your price by using your Credit Card.
 
+***
+
 Next Page: [Installation & Setup](https://github.com/tomaspettit/PPiLT_TomasPettit/wiki/Installation-&-Setup)
 
 Previous Page: [Home](https://github.com/tomaspettit/PPiLT_TomasPettit/wiki/Home)
