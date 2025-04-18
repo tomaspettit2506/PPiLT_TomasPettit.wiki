@@ -25,3 +25,9 @@ ionic serve
 # This will run the application onto the website http://localhost:8100.
 # Refresh the page after the loading page has been automatically navigate to the Home Page, because of Block aria-hidden.
 ```
+
+***
+
+Next Page: [Features](https://github.com/tomaspettit/PPiLT_TomasPettit/wiki/Features)
+
+Previous Page: [Key Features](https://github.com/tomaspettit/PPiLT_TomasPettit/wiki/Key-Features)
