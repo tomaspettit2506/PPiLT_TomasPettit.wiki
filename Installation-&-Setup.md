@@ -28,6 +28,6 @@ ionic serve
 
 ***
 
-Next Page: [Features](https://github.com/tomaspettit/PPiLT_TomasPettit/wiki/Features)
+Next Page: [Key Features](https://github.com/tomaspettit/PPiLT_TomasPettit/wiki/Key-Features)
 
-Previous Page: [Key Features](https://github.com/tomaspettit/PPiLT_TomasPettit/wiki/Key-Features)
+Previous Page: [Features](https://github.com/tomaspettit/PPiLT_TomasPettit/wiki/Features)
