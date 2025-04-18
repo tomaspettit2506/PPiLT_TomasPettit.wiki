@@ -1,5 +1,5 @@
 ## 🚀 Installation & Setup
-### 1. Set Up the Applications
+### Set Up the Applications
 To get started with ORE Software Tech Gadget, follow these steps:
 
 ```bash
