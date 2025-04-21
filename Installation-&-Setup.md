@@ -23,7 +23,7 @@ code .
 ```bash
 ionic serve
 # This will run the application onto the website http://localhost:8100.
-# Refresh the page after the loading page has been automatically navigate to the Home Page, because of Block aria-hidden.
+# Refresh the page after you navigate one of those page (click a button with an icon), because of Block aria-hidden.
 ```
 
 ***
