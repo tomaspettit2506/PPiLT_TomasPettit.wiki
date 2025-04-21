@@ -16,3 +16,9 @@
 6. **Profile:** Shows personal information (Name, Email, Phone, Address, Eircode).
 7. **Emergency Contact:** Real-time support for broken devices, scams, hacking, or viruses.
 8. **Payment:** Allows secure payment using credit card details (Card Number, Expiry Date, CVV) with a “Pay It” button to complete the transaction.
+
+***
+
+Next Page: [Technologies Used](https://github.com/tomaspettit/PPiLT_TomasPettit/wiki/Technologies-Used)
+
+Previous Page: [Installation & Setup](https://github.com/tomaspettit/PPiLT_TomasPettit/wiki/Installation-&-Setup)
